@@ -4,6 +4,7 @@ services:
     name: jo-brand
     runtime: node
     plan: free
+    region: frankfurt
     buildCommand: npm ci && npm run build
     startCommand: npm start -- -p $PORT
     envVars:
@@ -20,3 +21,5 @@ services:
 databases:
   - name: jo-brand-db
     plan: free
+    region: frankfurt
+    postgresMajorVersion: "16"
